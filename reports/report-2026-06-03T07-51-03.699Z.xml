@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<report>
+  <files>536</files>
+  <directories>94</directories>
+  <totalSize>27359925</totalSize>
+  <extensions>
+    <extension name="HEAD">4</extension>
+    <extension name="config">1</extension>
+    <extension name="description">1</extension>
+    <extension name=".sample">13</extension>
+    <extension name="index">1</extension>
+    <extension name="exclude">1</extension>
+    <extension name="main">2</extension>
+    <extension name=".idx">1</extension>
+    <extension name=".pack">1</extension>
+    <extension name="packed-refs">1</extension>
+    <extension name=".gitignore">1</extension>
+    <extension name=".md">32</extension>
+    <extension name=".json">50</extension>
+    <extension name=".js">95</extension>
+    <extension name=".ts">262</extension>
+    <extension name="LICENSE">16</extension>
+    <extension name=".mjs">8</extension>
+    <extension name=".map">34</extension>
+    <extension name="acorn">1</extension>
+    <extension name=".mts">2</extension>
+    <extension name=".txt">2</extension>
+    <extension name="tsc">1</extension>
+    <extension name="tsserver">1</extension>
+    <extension name="license">1</extension>
+    <extension name=".csv">2</extension>
+    <extension name=".xml">2</extension>
+  </extensions>
+</report>

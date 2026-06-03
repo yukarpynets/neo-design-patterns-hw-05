@@ -1,0 +1,32 @@
+Metric,Value
+Total Files,535
+Total Directories,94
+Total Size,27359611
+
+Extension,Count
+HEAD,4
+config,1
+description,1
+.sample,13
+index,1
+exclude,1
+main,2
+.idx,1
+.pack,1
+packed-refs,1
+.gitignore,1
+.md,32
+.json,50
+.js,95
+.ts,262
+LICENSE,16
+.mjs,8
+.map,34
+acorn,1
+.mts,2
+.txt,2
+tsc,1
+tsserver,1
+license,1
+.csv,1
+.xml,2
